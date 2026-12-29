@@ -1,0 +1,108 @@
+{
+  "features": [
+    "age",
+    "height_cm",
+    "weight_kg",
+    "body_fat_pct",
+    "diastolic",
+    "systolic",
+    "grip_force",
+    "sit_and_bend_forward_cm",
+    "sit_ups_counts",
+    "broad_jump_cm",
+    "bmi",
+    "gender_m"
+  ],
+  "numeric": [
+    "age",
+    "height_cm",
+    "weight_kg",
+    "body_fat_pct",
+    "diastolic",
+    "systolic",
+    "grip_force",
+    "sit_and_bend_forward_cm",
+    "sit_ups_counts",
+    "broad_jump_cm",
+    "bmi"
+  ],
+  "stats": {
+    "age": {
+      "median": 32.0,
+      "clip_lo": 21.0,
+      "clip_hi": 64.0,
+      "mean": 36.70426092686141,
+      "std": 13.519980474349794
+    },
+    "height_cm": {
+      "median": 169.2,
+      "clip_lo": 150.0,
+      "clip_hi": 186.1,
+      "mean": 168.62674061058644,
+      "std": 8.29767497027276
+    },
+    "weight_kg": {
+      "median": 67.46,
+      "clip_lo": 45.2,
+      "clip_hi": 96.9,
+      "mean": 67.42998023281353,
+      "std": 11.71054269411508
+    },
+    "body_fat_pct": {
+      "median": 22.8,
+      "clip_lo": 9.0,
+      "clip_hi": 40.7,
+      "mean": 23.166499366900943,
+      "std": 7.091265050040779
+    },
+    "diastolic": {
+      "median": 79.0,
+      "clip_lo": 54.0,
+      "clip_hi": 99.0,
+      "mean": 78.76133318690972,
+      "std": 10.464525724557225
+    },
+    "systolic": {
+      "median": 130.0,
+      "clip_lo": 100.0,
+      "clip_hi": 159.0,
+      "mean": 130.21688996266198,
+      "std": 14.412396751983515
+    },
+    "grip_force": {
+      "median": 38.0,
+      "clip_lo": 17.1,
+      "clip_hi": 59.09500000000008,
+      "mean": 36.968301120140566,
+      "std": 10.460227096125495
+    },
+    "sit_and_bend_forward_cm": {
+      "median": 16.2,
+      "clip_lo": -10.3,
+      "clip_hi": 30.39500000000007,
+      "mean": 15.198760158137492,
+      "std": 8.017497470731731
+    },
+    "sit_ups_counts": {
+      "median": 42.0,
+      "clip_lo": 1.0499999999999972,
+      "clip_hi": 67.0,
+      "mean": 39.80825829123655,
+      "std": 14.123568323373092
+    },
+    "broad_jump_cm": {
+      "median": 193.0,
+      "clip_lo": 95.05,
+      "clip_hi": 264.0,
+      "mean": 190.56595651218979,
+      "std": 38.61838120724033
+    },
+    "bmi": {
+      "median": 23.486805730762104,
+      "clip_lo": 17.722117202268432,
+      "clip_hi": 31.715670838770382,
+      "mean": 23.58309751974012,
+      "std": 2.8499996160798027
+    }
+  }
+}

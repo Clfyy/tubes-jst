@@ -1,0 +1,91 @@
+{
+  "features": [
+    "age",
+    "height_cm",
+    "weight_kg",
+    "heart_rate",
+    "blood_pressure",
+    "sleep_hours",
+    "nutrition_quality",
+    "activity_index",
+    "bmi",
+    "smokes",
+    "gender_m"
+  ],
+  "numeric": [
+    "age",
+    "height_cm",
+    "weight_kg",
+    "heart_rate",
+    "blood_pressure",
+    "sleep_hours",
+    "nutrition_quality",
+    "activity_index",
+    "bmi"
+  ],
+  "stats": {
+    "age": {
+      "median": 49.0,
+      "clip_lo": 18.0,
+      "clip_hi": 79.0,
+      "mean": 49.148529411764706,
+      "std": 17.836429943558993
+    },
+    "height_cm": {
+      "median": 174.0,
+      "clip_lo": 150.0,
+      "clip_hi": 199.0,
+      "mean": 174.60441176470587,
+      "std": 14.493131576345858
+    },
+    "weight_kg": {
+      "median": 82.0,
+      "clip_lo": 45.0,
+      "clip_hi": 152.21000000000663,
+      "mean": 82.7418676470589,
+      "std": 22.669422873634623
+    },
+    "heart_rate": {
+      "median": 70.35,
+      "clip_lo": 45.0,
+      "clip_hi": 100.82300000000002,
+      "mean": 70.41589852941176,
+      "std": 11.712319156994141
+    },
+    "blood_pressure": {
+      "median": 120.0,
+      "clip_lo": 90.0,
+      "clip_hi": 154.282,
+      "mean": 120.00341764705881,
+      "std": 14.488807836993892
+    },
+    "sleep_hours": {
+      "median": 7.5,
+      "clip_lo": 4.0,
+      "clip_hi": 10.9,
+      "mean": 7.506176470588237,
+      "std": 1.4224637175273263
+    },
+    "nutrition_quality": {
+      "median": 5.005,
+      "clip_lo": 0.1459,
+      "clip_hi": 9.9,
+      "mean": 5.0450975,
+      "std": 2.875343018975851
+    },
+    "activity_index": {
+      "median": 3.0,
+      "clip_lo": 1.05,
+      "clip_hi": 4.95,
+      "mean": 3.0120073529411764,
+      "std": 1.1312512008204452
+    },
+    "bmi": {
+      "median": 26.865198137646153,
+      "clip_lo": 12.368265093148496,
+      "clip_hi": 53.9816470403387,
+      "mean": 27.67428117467307,
+      "std": 8.921632997048045
+    }
+  }
+}
