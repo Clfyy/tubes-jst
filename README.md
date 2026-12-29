@@ -2,7 +2,7 @@
 
 Proyek kelompok beranggotakan 2 orang. Arsitektur yang diimplementasikan
 dan diuji pada kedua dataset kelompok adalah **Multilayer Perceptron
-(MLP) teregularisasi**:
+(MLP) dan Wide & Deep**:
 
 ```text
 Input -> Dense 64 -> BatchNorm -> ReLU -> Dropout 0,30
